@@ -1,48 +1,35 @@
-# Hi 👋! My name is Pedro Marineli, from São Paulo, Brazil.
+# Hi, I'm Pedro Marineli
 
-<table>
-<tr>
-<td valign="top" width="650">
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="42" alt="AWS" style="filter: drop-shadow(0 0 1px #fff);" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="42" alt="Terraform" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="42" alt="Kubernetes" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="42" alt="Docker" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="42" alt="Jenkins" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" alt="Python" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="42" alt="Bash" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="42" alt="Linux" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" />
-</p>
+DevOps Engineer based in São Paulo, Brazil. I build CI/CD pipelines, infrastructure as code and cloud automation on AWS, with a background in Cloud and DevSecOps.
 
-<br>
+## What I do
 
-<p>
-<a href="https://www.linkedin.com/in/pedromarineli" target="_blank">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:pedrohenrique.marineli@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-&nbsp;
-<a href="https://www.credly.com" target="_blank">
-<img src="https://img.shields.io/badge/AWS-CERTIFIED-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS Certified" />
-</a>
-</p>
+- CI/CD pipelines with GitHub Actions and Jenkins, automating build, testing and deployment
+- Infrastructure as code with Terraform on AWS
+- Containers with Docker and Kubernetes
+- Observability with Prometheus and Grafana
+- Automation with Python and Bash on Linux
 
-</td>
-<td valign="middle" align="center" width="350">
-<!-- Coloque a URL do seu GIF aqui -->
-<img src="https://media1.tenor.com/m/pi6p_4EaVyoAAAAC/dragon-ball-gt-android17.gif" width="340" alt="Profile GIF" />
-</td>
-</tr>
-</table>
+## Tech stack
+
+**Cloud & IaC:** AWS · Terraform
+**Containers & orchestration:** Docker · Kubernetes
+**CI/CD:** GitHub Actions · Jenkins
+**Observability:** Prometheus · Grafana
+**Scripting & OS:** Python · Bash · Linux · Git
+
+## Featured projects
+
+- [pb-kubernetes-jenkins](https://github.com/PedroMarineli/pb-kubernetes-jenkins) — CI/CD pipeline with Jenkins deploying a Python application to Kubernetes with Docker
+- [aws-wordpress-ec2](https://github.com/PedroMarineli/aws-wordpress-ec2) — WordPress deployment on AWS (EC2, VPC) with Bash automation
+- [monitoramento-web-compass](https://github.com/PedroMarineli/monitoramento-web-compass) — Web server monitoring on AWS EC2 with Nginx, Bash and cron, with Discord alerts
+- [pipelines-jenkins-uol](https://github.com/PedroMarineli/pipelines-jenkins-uol) — Jenkins CI/CD pipelines with Docker and Kubernetes
+
+## Certifications
+
+- AWS Certified Cloud Practitioner
+- KodeKloud DevOps Mastery Specialization
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/pedromarineli](https://www.linkedin.com/in/pedromarineli/)
